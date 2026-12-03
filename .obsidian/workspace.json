@@ -8,31 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b749dfd4a821ec23",
-            "type": "leaf",
-            "state": {
-              "type": "pkmer-downloader",
-              "state": {},
-              "icon": "bookmark",
-              "title": "Pkmer Market"
-            }
-          },
-          {
             "id": "6a2aff42b76cccc0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/考研/408/代码/十七届蓝桥杯大赛软件赛省赛大学B组C&C++.md",
+                "file": "content/posts/考研/408/代码/校赛/2026新疆政法学院百度之星校内选拔赛.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "十七届蓝桥杯大赛软件赛省赛大学B组C&C++"
+              "title": "2026新疆政法学院百度之星校内选拔赛"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -170,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "content/posts/考研/未命名.md",
+                "file": "content/posts/考研/408/代码/校赛/2026新疆政法学院百度之星校内选拔赛.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -198,24 +187,13 @@
               "icon": "message-square",
               "title": "Copilot (Quick Chat)"
             }
-          },
-          {
-            "id": "ff3753cdbf517730",
-            "type": "leaf",
-            "state": {
-              "type": "copilot-agent-chat-view",
-              "state": {},
-              "icon": "copilot-agent",
-              "title": "Copilot Agent"
-            }
           }
         ],
         "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 465.833251953125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -233,9 +211,15 @@
   },
   "active": "6a2aff42b76cccc0",
   "lastOpenFiles": [
+    "content/posts/考试/六级.md",
+    "content/posts/考研/408/代码/校赛/2026新疆政法学院百度之星校内选拔赛.md",
+    "content/posts/考研/408/代码/校赛/新疆政法学院天梯赛选拔赛.md",
+    "content/posts/考研/408/代码/校赛/新疆政法学院十七届蓝桥杯大赛软件赛校赛C&C++.md",
+    "content/posts/考研/408/代码/校赛",
+    "未命名.base",
+    "content/posts/考研/408/代码/十七届蓝桥杯大赛软件赛省赛大学B组C&C++.md",
     "content/posts/考研/408/代码/十七届蓝桥杯大赛软件赛校赛C&C++.md",
     "content/posts/考研/408/代码/B3619 10 进制转 x 进制(用数组实现栈).md",
-    "content/posts/考研/408/代码/十七届蓝桥杯大赛软件赛省赛大学B组C&C++.md",
     "content/posts/考研/未命名.md",
     "content/posts/考研/408/代码/26代码打卡营/Day23 B3614 【模板】栈.md",
     "content/posts/考研/408/代码/26代码打卡营/Day24 B3643 图的存储.md",
@@ -254,11 +238,7 @@
     "content/posts/考研/408/代码/26代码打卡营/Day15 B2064 斐波那契数列.md",
     "content/posts/考研/408/代码/26代码打卡营/Day6 P5726 【深基4.习9】打分.md",
     "content/posts/考研/408/代码/26代码打卡营/Day29 B3860 【语言月赛 202309】 pip install.md",
-    "content/posts/考试/六级.md",
     "content/posts/期末/路由交换技术.md",
-    "content/posts/期末/计算机网络安全.md",
-    "content/posts/考研/数学/第十八届全国大学生数学竞赛（非数学A类）初赛解析.md",
-    "content/posts/考试/大学生数学竞赛 mind.md",
     "content/posts/考研/数学",
     "content/posts/考研/408/代码/26代码打卡营",
     "content/posts/考研/408/代码",
@@ -267,8 +247,6 @@
     "layouts/partials/contact.txt",
     "layouts/partials/新建 文本文档.txt",
     "layouts/partials/pet.html",
-    "layouts/index.html",
-    "layouts/partials/base-map.html",
     "Pasted image 20261026122532.png",
     "static/favicon-32x32.png",
     "static/favicon-16x16.png",
