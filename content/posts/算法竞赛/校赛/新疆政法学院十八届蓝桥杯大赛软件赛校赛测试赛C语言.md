@@ -2,7 +2,7 @@
 draft: false
 series: 未分类
 date: 2026-12-08T00:25:42+08:00
-lastmod: 2026-12-08T00:54:29+08:00
+lastmod: 2026-12-08T00:54:34+08:00
 title: 新疆政法学院十八届蓝桥杯大赛软件赛校赛测试赛C语言
 ---
 # [A、Hello Lanqiao](https://www.lanqiao.cn/problems/19791/learning/)
