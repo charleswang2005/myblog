@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 296.8333435058594
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "1cffa277ebbe71e6",
@@ -161,7 +162,7 @@
               "state": {
                 "file": "content/posts/考试/六级.md",
                 "followCursor": false,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
