@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/考试/六级.md",
+                "file": "content/posts/算法竞赛/蓝桥杯/新疆政法学院十八届蓝桥杯大赛软件赛校赛C语言.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "六级"
+              "title": "新疆政法学院十八届蓝桥杯大赛软件赛校赛C语言"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "1cffa277ebbe71e6",
@@ -160,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "content/posts/考试/六级.md",
+                "file": "content/posts/算法竞赛/蓝桥杯/新疆政法学院十八届蓝桥杯大赛软件赛校赛C语言.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -212,19 +211,20 @@
   },
   "active": "6a2aff42b76cccc0",
   "lastOpenFiles": [
-    "content/posts/考试/考试.md",
+    "content/posts/算法竞赛/蓝桥杯/新疆政法学院十八届蓝桥杯大赛软件赛校赛测试赛C语言.md",
+    "content/posts/算法竞赛/蓝桥杯/2026新疆政法学院百度之星校内选拔赛.md",
+    "content/posts/算法竞赛/蓝桥杯/新疆政法学院十八届蓝桥杯大赛软件赛校赛C语言.md",
     "content/posts/考试/六级.md",
-    "content/posts/算法竞赛/校赛/新疆政法学院十八届蓝桥杯大赛软件赛校赛测试赛C语言.md",
-    "content/posts/算法竞赛/校赛/2026新疆政法学院百度之星校内选拔赛.md",
-    "content/posts/算法竞赛/校赛/新疆政法学院十七届蓝桥杯大赛软件赛校赛C&C++.md",
-    "content/posts/算法竞赛/校赛/新疆政法学院天梯赛选拔赛.md",
+    "content/posts/考试/考试.md",
+    "content/posts/算法竞赛/蓝桥杯/新疆政法学院十七届蓝桥杯大赛软件赛校赛C&C++.md",
+    "content/posts/算法竞赛/蓝桥杯/新疆政法学院天梯赛选拔赛.md",
     "content/posts/算法竞赛/十七届蓝桥杯大赛软件赛省赛大学B组C&C++.md",
     "content/posts/算法竞赛/牛客周赛/牛客周赛 Round 173.md",
     "content/posts/算法竞赛/牛客周赛",
     "content/posts/跑步故事/2026图木舒克马拉松赛记.md",
     "content/posts/未分类/鼻炎.md",
     "content/posts/算法竞赛",
-    "content/posts/算法竞赛/校赛",
+    "content/posts/算法竞赛/蓝桥杯",
     "未命名.base",
     "content/posts/考研/408/代码/十七届蓝桥杯大赛软件赛校赛C&C++.md",
     "content/posts/考研/408/代码/B3619 10 进制转 x 进制(用数组实现栈).md",
@@ -241,7 +241,6 @@
     "content/posts/考研/408/代码/26代码打卡营/Day2 B3946 【语言月赛 202403】 2014.md",
     "content/posts/考研/408/代码/26代码打卡营/Day1 B4011 【语言月赛 202407】 speech.md",
     "content/posts/考研/408/代码/26代码打卡营/Day22 B3616 【模板】队列.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day9&Day26 B3612 【深进1.例1】求区间和.md",
     "content/posts/考研/数学",
     "content/posts/考研/408/代码/26代码打卡营",
     "content/posts/考研/408/代码",
