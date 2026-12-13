@@ -2,7 +2,7 @@
 draft: false
 series: 未分类
 date: 2026-11-24T10:34:17+08:00
-lastmod: 2026-11-24T10:36:12+08:00
+lastmod: 2026-12-13T12:51:54+08:00
 tags:
   - 26代码打卡营
 title: Day29 B3860 【语言月赛 202309】 pip install
