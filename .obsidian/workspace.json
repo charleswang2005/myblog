@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/6.年度计划/2026.md",
+                "file": "content/posts/期末/应用密码学.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026"
+              "title": "应用密码学"
             }
           }
         ],
@@ -98,8 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "1cffa277ebbe71e6",
@@ -228,6 +227,7 @@
   },
   "active": "668f3f481530af20",
   "lastOpenFiles": [
+    "content/posts/6.年度计划/2026.md",
     "content/posts/考研/408/代码/26代码打卡营/Day29 B3860 【语言月赛 202309】 pip install.md",
     "content/posts/考研/408/代码/B3619 10 进制转 x 进制(用数组实现栈).md",
     "content/posts/考研/408/代码/26代码打卡营/Day27&Day28 B3625 迷宫寻路.md",
@@ -253,7 +253,6 @@
     "content/posts/考研/408/代码/26代码打卡营/Day5 B3680 【语言月赛202211】 BAN-PICK.md",
     "content/posts/考研/408/代码/26代码打卡营/Day4 B3779 【语言月赛202306】 课桌.md",
     "content/posts/考研/408/代码/26代码打卡营/Day3 B3908 【语言月赛 202312】 异或构造题？.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day2 B3946 【语言月赛 202403】 2014.md",
     "content/posts/算法竞赛/牛客周赛",
     "content/posts/算法竞赛",
     "content/posts/算法竞赛/蓝桥杯",
