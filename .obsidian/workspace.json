@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/考研/408/代码/26代码打卡营/Day29 B3860 【语言月赛 202309】 pip install.md",
+                "file": "content/posts/6.年度计划/2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Day29 B3860 【语言月赛 202309】 pip install"
+              "title": "2026"
             }
           }
         ],
@@ -98,7 +98,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 594.8333740234375
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "1cffa277ebbe71e6",
@@ -174,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "content/posts/考研/408/代码/26代码打卡营/Day29 B3860 【语言月赛 202309】 pip install.md",
+                "file": "content/posts/6.年度计划/2026.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -227,8 +228,8 @@
   },
   "active": "668f3f481530af20",
   "lastOpenFiles": [
-    "content/posts/考研/408/代码/B3619 10 进制转 x 进制(用数组实现栈).md",
     "content/posts/考研/408/代码/26代码打卡营/Day29 B3860 【语言月赛 202309】 pip install.md",
+    "content/posts/考研/408/代码/B3619 10 进制转 x 进制(用数组实现栈).md",
     "content/posts/考研/408/代码/26代码打卡营/Day27&Day28 B3625 迷宫寻路.md",
     "content/posts/考研/408/代码/26代码打卡营/Day25 B3965 【语言月赛 202404】 神秘排列.md",
     "content/posts/考研/408/代码/26代码打卡营/Day24 B3643 图的存储.md",
