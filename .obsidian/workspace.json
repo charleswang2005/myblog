@@ -6,7 +6,7 @@
       {
         "id": "ec47a0a9eac03895",
         "type": "tabs",
-        "dimension": 83.23317307692307,
+        "dimension": 83.25358851674642,
         "children": [
           {
             "id": "668f3f481530af20",
@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/期末/应用密码学.md",
+                "file": "content/posts/期末/Linux 系统及应用.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "应用密码学"
+              "title": "Linux 系统及应用"
             },
             "group": "9d75d81020c1fa48"
           }
@@ -28,7 +28,7 @@
       {
         "id": "fde00247a234064f",
         "type": "tabs",
-        "dimension": 16.766826923076923,
+        "dimension": 16.74641148325359,
         "children": [
           {
             "id": "9d81d63a4076ef6e",
@@ -36,13 +36,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "content/posts/期末/应用密码学.md",
+                "file": "content/posts/期末/Linux 系统及应用.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "应用密码学 的大纲"
+              "title": "Linux 系统及应用 的大纲"
             },
             "group": "9d75d81020c1fa48"
           }
@@ -108,8 +108,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "1cffa277ebbe71e6",
@@ -238,9 +237,17 @@
   },
   "active": "668f3f481530af20",
   "lastOpenFiles": [
+    "本地/Linux系统及应用课程知识点归纳-豆包Ai生成.md",
+    "content/posts/期末/Linux 系统及应用.md",
+    "content/posts/期末/应用密码学.md",
+    "content/posts/期末/路由交换技术.md",
+    "本地/P1、参与困难家庭评议小组后的低沉消退.md",
+    "content/posts/期末/Python程序设计.md",
+    "content/posts/期末/操作系统.md",
+    "content/posts/跑步故事/2026图木舒克马拉松赛记.md",
+    "content/posts/6.年度计划/2026.md",
     "Pasted image 20261214231223.png",
     "copilot/copilot-conversations/DES_S-box_Compression_Outputs@20261214_230318.md",
-    "content/posts/6.年度计划/2026.md",
     "content/posts/考研/408/代码/26代码打卡营/Day29 B3860 【语言月赛 202309】 pip install.md",
     "content/posts/考研/408/代码/B3619 10 进制转 x 进制(用数组实现栈).md",
     "content/posts/考研/408/代码/26代码打卡营/Day27&Day28 B3625 迷宫寻路.md",
@@ -257,13 +264,6 @@
     "content/posts/考研/408/代码/26代码打卡营/Day14 B2127 求正整数 2 和 n 之间的完全数.md",
     "content/posts/考研/408/代码/26代码打卡营/Day13 P5739 【深基7.例7】计算阶乘.md",
     "content/posts/考研/408/代码/26代码打卡营/Day12&Day19 B2089 数组逆序重存放.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day11 B2111 基因相关性.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day10 P5728 【深基5.例5】旗鼓相当的对手.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day9&Day26 B3612 【深进1.例1】求区间和.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day8 B3674 【语言月赛202210】 标题修改.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day7 P5736 【深基7.例2】质数筛.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day6 P5726 【深基4.习9】打分.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day5 B3680 【语言月赛202211】 BAN-PICK.md",
     "content/posts/算法竞赛/牛客周赛",
     "content/posts/算法竞赛",
     "content/posts/算法竞赛/蓝桥杯",
@@ -283,7 +283,6 @@
     "7c2f5f941d186a2d641200aa17da4e3d.jpg",
     "屏幕截图 2026-09-18 134515.png",
     "屏幕截图 2026-09-18 134602.png",
-    "屏幕截图 2026-09-18 134724.png",
     "未命名.canvas"
   ]
 }
