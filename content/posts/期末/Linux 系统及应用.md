@@ -3,7 +3,7 @@ draft: false
 series: 未分类
 title: Linux 系统及应用
 date: 2026-09-04T11:51:30+08:00
-lastmod: 2026-12-15T11:14:50+08:00
+lastmod: 2026-12-15T11:27:19+08:00
 ---
 # 考核
 课堂考勤10%+作业10%+实验报告30%+期末50%
@@ -103,7 +103,10 @@ Debian系列。
 对。
 
 **32. Linux与Windows主要区别（至少4点）。**  
-①Linux开源、Windows专有；②Linux多发行版、Windows统一发行；③Linux用/根目录树、Windows用盘符；④Linux默认区分大小写、Windows默认不区分。
+①Linux开源、Windows专有；
+②Linux多发行版、Windows统一发行；
+③Linux用/根目录树、Windows用盘符；
+④Linux默认区分大小写、Windows默认不区分。
 # 2 文件浏览与文本处理
 ## 练习题
 **1. 如何长格式列出当前目录文件？**  
