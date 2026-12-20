@@ -159,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "content/posts/6.年度计划/2026.md",
+                "file": "content/posts/期末/操作系统.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -199,7 +199,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -219,7 +219,7 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "668f3f481530af20",
+  "active": "a36385898a8a50eb",
   "lastOpenFiles": [
     "content/posts/期末/计算机网络安全.md",
     "content/posts/期末/路由交换技术期末.md",
@@ -227,10 +227,10 @@
     "content/posts/期末/路由交换技术.md",
     "content/posts/6.年度计划/2026.md",
     "content/posts/期末/Linux 系统及应用.md",
-    "content/posts/算法竞赛/蓝桥杯/新疆政法学院十八届蓝桥杯大赛软件赛校赛C语言.md",
+    "content/posts/考试/算法竞赛/蓝桥杯/新疆政法学院十八届蓝桥杯大赛软件赛校赛C语言.md",
     "content/posts/期末/应用密码学.md",
-    "content/posts/算法竞赛/蓝桥杯/新疆政法学院十八届蓝桥杯大赛软件赛校赛测试赛C语言.md",
-    "content/posts/算法竞赛/蓝桥杯/2026新疆政法学院百度之星校内选拔赛.md",
+    "content/posts/考试/算法竞赛/蓝桥杯/新疆政法学院十八届蓝桥杯大赛软件赛校赛测试赛C语言.md",
+    "content/posts/考试/算法竞赛/蓝桥杯/2026新疆政法学院百度之星校内选拔赛.md",
     "本地/Linux系统及应用课程知识点归纳-豆包Ai生成.md",
     "本地/P1、参与困难家庭评议小组后的低沉消退.md",
     "content/posts/期末/Python程序设计.md",
@@ -248,9 +248,9 @@
     "content/posts/考研/408/代码/26代码打卡营/Day21 P4913 【深基16.例3】二叉树深度.md",
     "content/posts/考研/408/代码/26代码打卡营/Day20 P1223 排队接水.md",
     "content/posts/考研/408/代码/26代码打卡营/Day18 B3673 【语言月赛202210】垃圾分类.md",
-    "content/posts/算法竞赛/牛客周赛",
-    "content/posts/算法竞赛",
-    "content/posts/算法竞赛/蓝桥杯",
+    "content/posts/考试/算法竞赛/牛客周赛",
+    "content/posts/考试/算法竞赛",
+    "content/posts/考试/算法竞赛/蓝桥杯",
     "未命名.base",
     "content/posts/考研/数学",
     "content/posts/考研/408/代码/26代码打卡营",
