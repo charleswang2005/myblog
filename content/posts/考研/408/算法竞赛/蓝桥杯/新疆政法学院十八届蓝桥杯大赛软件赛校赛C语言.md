@@ -2,7 +2,7 @@
 draft: false
 series: 未分类
 date: 2026-12-12T21:50:59+08:00
-lastmod: 2026-12-17T18:45:35+08:00
+lastmod: 2026-12-27T12:49:51+08:00
 title: 新疆政法学院十八届蓝桥杯大赛软件赛校赛C语言
 ---
 # [A、下一次生日](https://www.lanqiao.cn/problems/19848/learning/?page=1&first_category_id=1&status=2)
@@ -159,4 +159,53 @@ int main()
     return 0;
 }
 ```
-G、
+# [G、圆上移动【算法赛】](https://www.lanqiao.cn/problems/21341/learning/?page=1&first_category_id=1&name=%E5%9C%86%E4%B8%8A)
+```C++
+#include <iostream>
+using namespace std;
+int a[100005];
+int main()
+{
+  int n,m,x;
+  int ans=0;
+  cin>>n>>m>>x;
+  x%=m;
+  while(n--)
+  {
+    int a;
+    cin>>a;
+    if(a!=0)
+    {
+      x=((x+a)%m+m)%m;
+    }
+    if(x==0) ans++;
+  }
+  cout<<ans;
+  return 0;
+}
+```
+# [H、新生保护计划](https://www.lanqiao.cn/problems/21732/learning/?page=1&first_category_id=1&name=%E6%96%B0%E7%94%9F%E4%BF%9D%E6%8A%A4)
+```C++
+#include <bits/stdc++.h>
+using namespace std;
+int main()
+{
+  int n;
+  cin>>n;
+  int sum=0;
+  while(n>0)
+  {
+    string s=to_string(n);
+    int total=0;
+    for(int i=0;s[i];i++)
+    {
+      total+=s[i]-'0';
+    }
+
+    n-=total;
+    sum++;
+  }
+  cout<<sum;
+  return 0;
+}
+```

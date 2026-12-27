@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/期末/操作系统.md",
+                "file": "content/posts/考研/408/算法竞赛/蓝桥杯/新疆政法学院十八届蓝桥杯大赛软件赛校赛C语言.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "操作系统"
+              "title": "新疆政法学院十八届蓝桥杯大赛软件赛校赛C语言"
             }
           }
         ]
@@ -99,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "content/posts/期末/路由交换技术期末.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -159,7 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "content/posts/期末/操作系统.md",
+                "file": "content/posts/期末/路由交换技术期末.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -197,9 +198,21 @@
               "icon": "copilot-agent",
               "title": "Copilot Agent"
             }
+          },
+          {
+            "id": "5b991e2641b01bc5",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "content/posts/期末/路由交换技术期末.md"
+              },
+              "icon": "lucide-info",
+              "title": "笔记属性"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -219,45 +232,45 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "a36385898a8a50eb",
+  "active": "668f3f481530af20",
   "lastOpenFiles": [
-    "content/posts/期末/计算机网络安全.md",
+    "content/posts/考研/408/算法竞赛/蓝桥杯/新疆政法学院十八届蓝桥杯大赛软件赛校赛测试赛C语言.md",
+    "content/posts/考研/408/算法竞赛/2026新疆政法学院百度之星校内选拔赛.md",
     "content/posts/期末/路由交换技术期末.md",
-    "copilot/copilot-conversations/SW1_VLAN_Trunk_Configuration@20261219_190603.md",
+    "Pasted image 20261226140447.png",
+    "copilot/copilot-conversations/丢5分原因@20261225_130535.md",
+    "copilot/memory/Recent Conversations.md",
+    "copilot/memory",
     "content/posts/期末/路由交换技术.md",
-    "content/posts/6.年度计划/2026.md",
-    "content/posts/期末/Linux 系统及应用.md",
-    "content/posts/考试/算法竞赛/蓝桥杯/新疆政法学院十八届蓝桥杯大赛软件赛校赛C语言.md",
-    "content/posts/期末/应用密码学.md",
-    "content/posts/考试/算法竞赛/蓝桥杯/新疆政法学院十八届蓝桥杯大赛软件赛校赛测试赛C语言.md",
-    "content/posts/考试/算法竞赛/蓝桥杯/2026新疆政法学院百度之星校内选拔赛.md",
-    "本地/Linux系统及应用课程知识点归纳-豆包Ai生成.md",
-    "本地/P1、参与困难家庭评议小组后的低沉消退.md",
-    "content/posts/期末/Python程序设计.md",
     "content/posts/期末/操作系统.md",
+    "content/posts/考研/408/BOK408.md",
+    "content/posts/考试/考试.md",
+    "content/posts/期末/Python程序设计.md",
+    "content/posts/考研/未命名.md",
+    "content/posts/算法竞赛/十七届蓝桥杯大赛软件赛省赛大学B组C&C++.md",
+    "content/posts/考试/大学生数学竞赛.md",
+    "content/posts/算法竞赛/牛客周赛/牛客周赛 Round 173.md",
+    "content/posts/考试/大学生数学竞赛 mind.md",
+    "content/posts/算法竞赛/牛客周赛",
+    "content/posts/算法竞赛",
     "content/posts/跑步故事/2026图木舒克马拉松赛记.md",
+    "content/posts/考研/意向院校（base on 面试比）.md",
+    "content/posts/考研/烤盐进程.md",
+    "content/posts/6.年度计划/2026.md",
+    "content/posts/考研/408/算法竞赛/蓝桥杯/新疆政法学院十八届蓝桥杯大赛软件赛校赛C语言.md",
+    "content/posts/期末/计算机网络安全.md",
+    "copilot/copilot-conversations/SW1_VLAN_Trunk_Configuration@20261219_190603.md",
+    "content/posts/期末/Linux 系统及应用.md",
+    "content/posts/期末/应用密码学.md",
+    "本地/Linux系统及应用课程知识点归纳-豆包Ai生成.md",
     "Pasted image 20261214231223.png",
-    "copilot/copilot-conversations/DES_S-box_Compression_Outputs@20261214_230318.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day29 B3860 【语言月赛 202309】 pip install.md",
-    "content/posts/考研/408/代码/B3619 10 进制转 x 进制(用数组实现栈).md",
-    "content/posts/考研/408/代码/26代码打卡营/Day27&Day28 B3625 迷宫寻路.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day25 B3965 【语言月赛 202404】 神秘排列.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day24 B3643 图的存储.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day23 B3614 【模板】栈.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day22 B3616 【模板】队列.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day21 P4913 【深基16.例3】二叉树深度.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day20 P1223 排队接水.md",
-    "content/posts/考研/408/代码/26代码打卡营/Day18 B3673 【语言月赛202210】垃圾分类.md",
-    "content/posts/考试/算法竞赛/牛客周赛",
-    "content/posts/考试/算法竞赛",
-    "content/posts/考试/算法竞赛/蓝桥杯",
+    "content/posts/考研/408/算法竞赛/牛客周赛",
+    "content/posts/考研/408/算法竞赛",
+    "content/posts/考研/408/算法竞赛/蓝桥杯",
     "未命名.base",
     "content/posts/考研/数学",
     "content/posts/考研/408/代码/26代码打卡营",
     "content/posts/考研/408/代码",
-    "content/posts/考研/408",
-    "layouts/partials/contact.html",
-    "layouts/partials/contact.txt",
     "Pasted image 20261026122532.png",
     "static/favicon-32x32.png",
     "static/favicon-16x16.png",
@@ -266,7 +279,6 @@
     "static/favicon-48x48.png",
     "7c2f5f941d186a2d641200aa17da4e3d.jpg",
     "屏幕截图 2026-09-18 134515.png",
-    "屏幕截图 2026-09-18 134602.png",
     "未命名.canvas"
   ]
 }
